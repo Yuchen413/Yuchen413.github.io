@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="w3.css">
   <style>
     .w3-sidebar a {font-family: "Roboto", sans-serif}
+    #publications li[id] {scroll-margin-top: 90px;}
     body,h1,h2,h3,h4,h5,h6,.w3-wide {font-family:Georgia, serif;}
   </style>
   <link rel="icon" type="image/png" href="images/psu.png">
@@ -70,19 +71,19 @@
             <h4>2027</h4>
 
       <dl>
-  <li>
-    <strong>ScamBridge: Bridging Language Model and Human in Scam Detection through Psychological Techniques</strong>
+  <li id="scambridge">
+    <strong>ScamBridge: Bridging Language Models and Humans in Scam Detection through Psychological Techniques</strong>
     <br>
     <u>Zhiqi Wang</u>, <u>Yichi Zhang</u>, Xiaozhi Yang, Dongwon Lee, <strong>Yuchen Yang</strong>
     <br>
-    <em>To appear in the Proceedings of the USENIX Security Symposium (Shepherd Accepted)</em>, 2027
+    <em>To appear in the Proceedings of the USENIX Security Symposium</em>, 2027
     <br>
     <em style="color:#E75480;">
       Estimated First-Round Acceptance Rate: 10.8% (251/2,328)
     </em>
     <br>
-    <span style="color:#4E83AA;">paper (coming soon)</span> |
-    <span style="color:#4E83AA;">code (coming soon)</span>
+    <a style="color: #4E83AA" href="https://arxiv.org/pdf/2612.26774">paper</a> |
+    <a style="color: #4E83AA" href="https://github.com/ZhiqiEliWang/scambridge">code</a>
   </li>
 </dl>
 
@@ -99,12 +100,38 @@
           Artifact Badges: Artifacts Available, Artifacts Functional, Results Reproduced.
         </em>
         <br>
-<!--          <a style="color: #4E83AA">paper (coming soon)</a> |-->
-<!--          <a style="color: #4E83AA">code (coming soon)</a>-->
         <a style="color: #4E83AA" href="https://arxiv.org/pdf/2610.08678">paper</a> |
         <a style="color: #4E83AA" href="https://github.com/YichiCS/Secure-Speculative-Decoding">code</a>
 <!--        <a style="color: #4E83AA" href="https://yuchenyang.org/docs/Securing-Non-Prefix-KV-Cache-Reuse-HijackKV.html">blog</a>-->
 
+        </li>
+      </dl>
+
+      <dl>
+        <li id="persistent-memory">
+          <strong>When Correct Memory Goes Wrong: Fuzzing Persistent Memory Use in LLM Agents</strong>
+          <br>
+          Yuqiao Meng, Luoxi Tang, Yingxue Zhang, <strong>Yuchen Yang</strong>, Zhaohan Xi
+          <br>
+          <em>To appear in the Proceedings of the International Conference on Learning Representations (ICLR)</em>, 2027
+          <br>
+          <a style="color: #4E83AA" href="https://arxiv.org/pdf/2609.38275">paper</a> |
+          <span style="color:#4E83AA;">code (coming soon)</span>
+        </li>
+      </dl>
+
+      <dl>
+        <li id="quantization-refusal">
+          <strong>When Refusal Looks Unchanged: Diagnosing Quantization in LLMs</strong>
+          <br>
+          <u>Deekshith Reddy Bhoomireddy</u>, <u>Rishit Rai</u>, <u>Zhiqi Wang</u>, <u>Yichi Zhang</u>, <strong>Yuchen Yang</strong>
+          <br>
+          <em>Accepted at the AAAI Workshop on LLM Agents Under Threat in Cyberspace</em>, 2027
+          <br>
+          <em style="color:#E75480;">Undergraduate-led work</em>
+          <br>
+          <span style="color:#4E83AA;">paper (coming soon)</span> |
+          <span style="color:#4E83AA;">code (coming soon)</span>
         </li>
       </dl>
 
@@ -140,8 +167,8 @@
     <br>
           <em style="color:#E75480;"> Acceptance Rate: 15.4% (2,917/17,669)</em>
           <br>
-            <a style="color: #4E83AA" href="https://arxiv.org/pdf/2606.21147">paper</a> |
-          <a style="color: #4E83AA">code (coming soon)</a>
+    <a style="color: #4E83AA" href="https://aclanthology.org/2026.emnlp-main.1107.pdf">paper</a> |
+    <a style="color: #4E83AA" href="https://aor-bench.github.io/">code</a>
   </li>
 </dl>
 
@@ -154,8 +181,7 @@
         <em> In the Proceedings of the International Conference on Machine Learning (ICML), </em>2026
         <br>
         <a style="color: #4E83AA" href="https://arxiv.org/pdf/2606.29807">paper</a> |
-          <a style="color: #4E83AA">code (coming soon)</a>
-<!--        <a style="color: #4E83AA" href="https://github.com/zhengyuan-jiang/PromptTune">code</a>-->
+        <a style="color: #4E83AA" href="https://github.com/chengyi-chris/geodistort-wm">code</a>
         </li>
       </dl>
 
@@ -205,7 +231,7 @@
         <br>
         <em> In the Proceedings of European Conference on Computer Vision (ECCV), </em>2024
         <br>
-        <a style="color: #4E83AA" href="https://www.arxiv.org/pdf/2407.10299">paper</a> |
+        <a style="color: #4E83AA" href="https://arxiv.org/pdf/2407.10299">paper</a> |
         <a style="color: #4E83AA" href="https://github.com/Yuchen413/AnomalyRuler">code</a>
         </li>
       </dl>
@@ -224,7 +250,7 @@
       </dl>
 
       <dl>
-        <li><strong>Ripplecot: Amplifying ripple effect of knowledge editing in language models via chain-of-thought in-context learning</strong>
+        <li><strong>RippleCOT: Amplifying Ripple Effect of Knowledge Editing in Language Models via Chain-of-Thought In-Context Learning</strong>
         <br>
         Zihao Zhao, <strong>Yuchen Yang</strong>, Yijiang Li, Yinzhi Cao
         <br>
@@ -284,7 +310,7 @@
       <dl>
         <li><strong>Fortifying Federated Learning against Membership Inference Attacks via Client-level Input Perturbation</strong>
         <br>
-        <strong>Yuchen Yang</strong>, Haolin Yuan, Bo Hui, Neil Gong, Yinzhi Cao
+        <strong>Yuchen Yang</strong>, Haolin Yuan, Bo Hui, Neil Gong, Neil Fendley, Philippe Burlina, Yinzhi Cao
         <br>
         <em> In the Proceedings of IEEE/IFIP International Conference on Dependable Systems and Networks (DSN) </em>2023
         <br>
